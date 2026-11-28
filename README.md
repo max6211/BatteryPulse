@@ -1,3 +1,4 @@
+<img width="1376" height="768" alt="github_social_preview_1795831905055" src="https://github.com/user-attachments/assets/7fb21860-f05f-492e-a7e7-8e70cac6ca91" />
 ## ⚡ BatteryPulse v2.0.0
 
 ### 🇬🇧 English
